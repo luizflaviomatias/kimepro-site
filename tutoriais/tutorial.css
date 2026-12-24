@@ -1,6 +1,6 @@
 /* Seção Tutorial: vídeo em tela de celular, capítulos e transcrição. As cores vêm do estilo.css do site. */
 .tutorial {
-  --tutorial-destaque: var(--hinomaru);
+  --tutorial-destaque: var(--rotulo);
   --tutorial-borda: var(--borda-clara);
   --tutorial-moldura: var(--carvao);
   --tutorial-texto-2: var(--texto-2);

@@ -6,7 +6,7 @@
   <title data-i18n="inicio.titulo">KimePro — Administre. Ensine. Evolua.</title>
   <meta name="description" data-i18n-attr="content:inicio.descricao" content="App para academias e escolas de lutas: agenda, check-in, evolução do aluno, cobrança por Pix e repasses aos professores. Da matrícula à graduação.">
   <meta name="theme-color" content="#141414">
-  <meta property="og:title" content="KimePro — Administre. Ensine. Evolua.">
+  <meta property="og:title" content="KimePro: sua academia de luta organizada, da matrícula à graduação">
   <meta property="og:description" content="Agenda, check-in, graduação, cobrança e repasses para academias e escolas de lutas.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KimePro">
@@ -34,6 +34,7 @@
   <link rel="stylesheet" href="tutoriais/tutorial.css">
   <script type="module" src="idioma.js"></script>
   <script type="module" src="tutoriais/tutorial.js"></script>
+  <script type="module" src="publicacao.js"></script>
 </head>
 <body>
   <a class="pular" href="#conteudo" data-i18n="comum.pular">Pular para o conteúdo</a>
@@ -47,11 +48,12 @@
         <a href="#tutorial" data-i18n="inicio.menu.tutorial">Tutorial</a>
         <a href="#planos" data-i18n="inicio.menu.planos">Planos</a>
         <a href="#perguntas" data-i18n="inicio.menu.perguntas">Perguntas</a>
-        <a href="instalar.html" data-i18n="inicio.menu.instalar">Instalar</a>
+        <a href="instalar.html" data-publicado hidden data-i18n="inicio.menu.instalar">Instalar</a>
       </nav>
       <div class="topo__acoes">
         <div class="seletor-de-idioma" data-seletor-de-idioma></div>
-        <a class="botao" href="instalar.html" data-i18n="inicio.instalar">Instalar o app</a>
+        <a class="botao" href="mailto:digitalworktechnologyconsult@gmail.com?subject=Quero%20testar%20o%20KimePro%20na%20minha%20academia" data-em-breve data-i18n="inicio.testar.curto" data-i18n-attr="href:inicio.testar.link">Quero testar</a>
+        <a class="botao" href="instalar.html" data-publicado hidden data-i18n="inicio.instalar">Instalar o app</a>
       </div>
     </div>
   </header>
@@ -60,33 +62,35 @@
     <section class="heroi">
       <div class="conteiner">
         <div>
-          <span class="rotulo" data-i18n="inicio.heroi.rotulo">Para academias e escolas de lutas</span>
-          <h1 data-i18n="inicio.heroi.titulo">Administre.<br>Ensine.<br><span>Evolua.</span></h1>
-          <p class="subtitulo" data-i18n="inicio.heroi.subtitulo">Da matrícula à graduação: agenda, check-in, evolução do aluno, cobrança por Pix e repasses aos professores num só app, no Android e no iPhone.</p>
+          <span class="rotulo" data-i18n="inicio.heroi.rotulo">Administre. Ensine. Evolua.</span>
+          <h1 data-i18n="inicio.heroi.titulo">Sua academia de luta organizada, <span>da matrícula à graduação</span></h1>
+          <p class="subtitulo" data-i18n="inicio.heroi.subtitulo">Saiba quem está devendo e cobre por Pix no WhatsApp. Agenda, check-in, graduação e repasses aos professores no mesmo app, no Android e no iPhone.</p>
+          <p class="situacao" data-em-breve data-i18n="inicio.heroi.situacao"><strong>Em desenvolvimento.</strong> Ainda não dá para instalar. Quer testar na sua academia antes do lançamento? Escreva para nós.</p>
           <div class="acoes">
-            <a class="botao" href="instalar.html" data-i18n="inicio.instalar">Instalar o app</a>
-            <a class="botao botao-secundario" href="#perfis" data-i18n="inicio.heroi.comoFunciona">Ver como funciona</a>
+            <a class="botao" href="mailto:digitalworktechnologyconsult@gmail.com?subject=Quero%20testar%20o%20KimePro%20na%20minha%20academia" data-em-breve data-i18n="inicio.testar" data-i18n-attr="href:inicio.testar.link">Quero testar na minha academia</a>
+            <a class="botao" href="instalar.html" data-publicado hidden data-i18n="inicio.instalar">Instalar o app</a>
+            <a class="botao botao-secundario" href="#tutorial" data-i18n="inicio.heroi.video">Ver o app em 1 min e meio</a>
           </div>
           <div class="barra-graduacao" aria-hidden="true">
             <span style="background:#f4f1ea"></span><span style="background:#1f4fa3"></span><span style="background:#5b2d8c"></span><span style="background:#6b3e1f"></span><span style="background:#141414;outline:1px solid #3a3a3a"></span><span style="background:#c9a227"></span>
           </div>
         </div>
 
-        <div class="celulares" aria-label="Telas do app para aluno e professor" data-i18n-attr="aria-label:inicio.celulares">
-          <div class="celular claro" role="img" aria-label="Tela do aluno com as aulas do dia e o progresso para a próxima faixa" data-i18n-attr="aria-label:inicio.celular.aluno">
+        <div class="celulares" aria-label="Exemplo das telas do dono e do aluno" data-i18n-attr="aria-label:inicio.celulares">
+          <div class="celular claro" role="img" aria-label="Tela do administrador com a lista de cobrança do dia, vencidos primeiro" data-i18n-attr="aria-label:inicio.celular.dono">
+            <div class="tt" data-i18n="inicio.celular.cobranca">Cobrança do dia</div>
+            <div class="mini" data-i18n="inicio.celular.vencidosPrimeiro">Vencidos primeiro</div>
+            <div class="aula"><span><b>Ana L.</b> <span data-i18n="inicio.celular.vencida">vencida</span></span><span class="selo" data-i18n="inicio.celular.cobrar">Cobrar</span></div>
+            <div class="aula"><span><b>Bruno S.</b> <span data-i18n="inicio.celular.venceHoje">vence hoje</span></span><span class="selo" data-i18n="inicio.celular.cobrar">Cobrar</span></div>
+            <div class="aula"><span><b>Carla M.</b></span><span class="selo ok" data-i18n="inicio.celular.paga">Paga</span></div>
+          </div>
+          <div class="celular escuro" role="img" aria-label="Tela do aluno com as aulas do dia e o progresso para a próxima faixa" data-i18n-attr="aria-label:inicio.celular.aluno">
             <div class="tt" data-i18n="inicio.celular.suasAulas">Suas aulas</div>
             <div class="progresso"><span></span></div>
             <div class="mini" data-i18n="inicio.celular.faixa">Faixa azul · faltam 8 aulas</div>
             <div class="aula"><span><b>18:00</b> <span data-i18n="modalidade.jiujitsu">Jiu-jitsu</span></span><span class="selo">Check-in</span></div>
             <div class="aula"><span><b>19:30</b> <span data-i18n="modalidade.boxe">Boxe</span></span><span class="selo ok" data-i18n="inicio.celular.confirmado">Confirmado</span></div>
             <div class="aula"><span><b>20:30</b> <span data-i18n="modalidade.capoeira">Capoeira</span></span><span class="selo">Check-in</span></div>
-          </div>
-          <div class="celular escuro" role="img" aria-label="Tela do professor com as turmas do dia e o botão para iniciar a aula" data-i18n-attr="aria-label:inicio.celular.professor">
-            <div class="tt" data-i18n="inicio.celular.suasTurmas">Suas turmas</div>
-            <div class="mini" data-i18n="inicio.celular.semana">Semana: 9 de 12 aulas dadas</div>
-            <div class="aula"><span><b>17:00</b> <span data-i18n="inicio.celular.kids">Kids</span></span><span class="selo" data-i18n="inicio.celular.iniciar">Iniciar</span></div>
-            <div class="aula"><span><b>18:00</b> <span data-i18n="inicio.celular.fundamentos">Fundamentos</span></span><span class="mini">18/24</span></div>
-            <div class="aula"><span><b>20:00</b> <span data-i18n="inicio.celular.avancado">Avançado</span></span><span class="mini">9/16</span></div>
           </div>
         </div>
       </div>
@@ -218,7 +222,7 @@
                 <h4>Escolha a academia</h4>
                 <p>Treina em mais de uma academia? Escolha qual abrir. Cada uma mostra o seu papel nela.</p>
                 <h4>Evolua: a visão do aluno</h4>
-                <p>Na aba Evolua, o aluno acompanha a jornada: faixa atual e quanto falta para a próxima. Logo abaixo, as aulas da semana em cada modalidade. Em Minhas faturas: o que vence, o Pix copia e cola e a cópia para o ContaCerta.</p>
+                <p>Na aba Evolua, o aluno acompanha a jornada: faixa atual e quanto falta para a próxima. Logo abaixo, as aulas da semana em cada modalidade. Em Minhas faturas: o que vence, o Pix copia e cola e a cópia para o ContaCerta [hoje LivreSim].</p>
                 <h4>Ensine: a visão do professor</h4>
                 <p>Professor? Na aba Ensine, o app pede a trava do celular antes de abrir. Ali ficam as aulas para dar, quem está pronto para graduar e o registro da graduação. E os repasses: o extrato do mês, com o fixo e o valor por aula dada.</p>
                 <h4>Administre: a gestão da academia</h4>
@@ -247,29 +251,33 @@
         <span class="rotulo" data-i18n="inicio.planos.rotulo">Planos</span>
         <h2 data-i18n="inicio.planos.titulo">Pague pelo tamanho da sua academia</h2>
         <p class="subtitulo" data-i18n="inicio.planos.subtitulo">O plano segue a quantidade de alunos ativos: quem treinou ou teve mensalidade nos últimos 30 dias. Aluno parado não conta.</p>
-        <div class="planos">
-          <article class="plano">
-            <h3 data-i18n="plano.inicio">Início</h3>
-            <div class="faixa" data-i18n="plano.inicio.faixa">até 40</div>
-            <p class="texto-2" data-i18n="plano.inicio.detalhe">alunos ativos · até 3 professores</p>
-          </article>
-          <article class="plano destaque">
-            <h3 data-i18n="plano.crescimento">Crescimento</h3>
-            <div class="faixa" data-i18n="plano.crescimento.faixa">41 a 120</div>
-            <p class="texto-2" data-i18n="plano.crescimento.detalhe">alunos ativos · até 8 professores</p>
-          </article>
-          <article class="plano">
-            <h3 data-i18n="plano.avancado">Avançado</h3>
-            <div class="faixa" data-i18n="plano.avancado.faixa">121 a 300</div>
-            <p class="texto-2" data-i18n="plano.avancado.detalhe">alunos ativos · até 20 professores</p>
-          </article>
-          <article class="plano">
-            <h3 data-i18n="plano.mestre">Mestre</h3>
-            <div class="faixa">300+</div>
-            <p class="texto-2" data-i18n="plano.mestre.detalhe">alunos ativos · professores ilimitados</p>
-          </article>
-        </div>
-        <p class="nota" data-i18n="inicio.planos.nota">Teste grátis de 14 dias, sem cartão. Os preços serão publicados no lançamento. Passou um pouco do limite? Há tolerância de um ciclo, e check-in e aulas nunca são bloqueados.</p>
+        <p class="planos-resumo" data-i18n="inicio.planos.resumo">São quatro planos, de <strong>até 40</strong> a <strong>mais de 300</strong> alunos ativos. Os preços saem no lançamento, e você testa por <strong>14 dias grátis, sem cartão</strong>.</p>
+        <details class="planos-detalhe">
+          <summary data-i18n="inicio.planos.verLimites">Ver os limites de cada plano</summary>
+          <div class="planos">
+            <article class="plano">
+              <h3 data-i18n="plano.inicio">Início</h3>
+              <div class="faixa" data-i18n="plano.inicio.faixa">até 40</div>
+              <p class="texto-2" data-i18n="plano.inicio.detalhe">alunos ativos · até 3 professores</p>
+            </article>
+            <article class="plano destaque">
+              <h3 data-i18n="plano.crescimento">Crescimento</h3>
+              <div class="faixa" data-i18n="plano.crescimento.faixa">41 a 120</div>
+              <p class="texto-2" data-i18n="plano.crescimento.detalhe">alunos ativos · até 8 professores</p>
+            </article>
+            <article class="plano">
+              <h3 data-i18n="plano.avancado">Avançado</h3>
+              <div class="faixa" data-i18n="plano.avancado.faixa">121 a 300</div>
+              <p class="texto-2" data-i18n="plano.avancado.detalhe">alunos ativos · até 20 professores</p>
+            </article>
+            <article class="plano">
+              <h3 data-i18n="plano.mestre">Mestre</h3>
+              <div class="faixa">300+</div>
+              <p class="texto-2" data-i18n="plano.mestre.detalhe">alunos ativos · professores ilimitados</p>
+            </article>
+          </div>
+        </details>
+        <p class="nota" data-i18n="inicio.planos.nota">Passou um pouco do limite? Há tolerância de um ciclo, e check-in e aulas nunca são bloqueados.</p>
       </div>
     </section>
 
@@ -308,7 +316,7 @@
           </details>
           <details>
             <summary data-i18n="inicio.pergunta.quando">Quando o app fica disponível?</summary>
-            <p data-i18n="inicio.pergunta.quando.resposta">O KimePro está em desenvolvimento. Quando for lançado, o app para Android e o endereço para iPhone ficam na página Como instalar.</p>
+            <p data-i18n="inicio.pergunta.quando.resposta">O KimePro está em desenvolvimento. Quando for lançado, o app para Android e o endereço para iPhone ficam na página Como instalar. Quer testar antes ou tirar uma dúvida? Escreva para <a href="mailto:digitalworktechnologyconsult@gmail.com?subject=KimePro">digitalworktechnologyconsult@gmail.com</a>.</p>
           </details>
         </div>
       </div>
@@ -318,8 +326,9 @@
       <div class="conteiner">
         <span class="rotulo" data-i18n="inicio.chamada.rotulo">Lançamento</span>
         <h2 data-i18n="inicio.chamada.titulo">Da matrícula à graduação</h2>
-        <p class="subtitulo" data-i18n="inicio.chamada.texto">Agenda, check-in, evolução do aluno e financeiro da academia num só app. Veja como instalar no Android e no iPhone.</p>
-        <a class="botao" href="instalar.html" data-i18n="inicio.instalar">Instalar o app</a>
+        <p class="subtitulo" data-i18n="inicio.chamada.texto">Agenda, check-in, evolução do aluno e financeiro da academia num só app, no Android e no iPhone.</p>
+        <a class="botao" href="mailto:digitalworktechnologyconsult@gmail.com?subject=Quero%20testar%20o%20KimePro%20na%20minha%20academia" data-em-breve data-i18n="inicio.testar" data-i18n-attr="href:inicio.testar.link">Quero testar na minha academia</a>
+        <a class="botao" href="instalar.html" data-publicado hidden data-i18n="inicio.instalar">Instalar o app</a>
       </div>
     </section>
   </main>
@@ -327,6 +336,7 @@
   <footer class="rodape">
     <div class="conteiner">
       <span data-i18n="comum.assinatura">KimePro · Administre. Ensine. Evolua.</span>
+      <span class="autor" data-i18n="comum.autor">Feito por <a href="https://luizflaviomatias.github.io/">Luiz Flávio Matias</a>, que trabalha com sistemas há mais de 15 anos · <a href="mailto:digitalworktechnologyconsult@gmail.com?subject=KimePro">Contato</a></span>
       <nav aria-label="Documentos" data-i18n-attr="aria-label:comum.documentos">
         <a href="instalar.html" data-i18n="comum.comoInstalar">Como instalar</a>
         <a href="privacidade.html" data-i18n="comum.privacidade">Política de privacidade</a>

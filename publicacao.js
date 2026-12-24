@@ -1,4 +1,4 @@
-// Liga os botões de instalação quando a versão estiver publicada. O versao.json é a única fonte: o app Android lê o
+// Na página inicial e na de instalação: troca o "em breve" ([data-em-breve]) pela instalação ([data-publicado]) quando a versão estiver publicada. O versao.json é a única fonte: o app Android lê o
 // mesmo arquivo para avisar sobre versão nova. Sem ele (ou com "publicado": false), a página continua "em breve".
 async function lerPublicacao() {
   try {
@@ -14,8 +14,8 @@ async function lerPublicacao() {
 function mostrarPublicado({ apk, web }) {
   for (const elemento of document.querySelectorAll('[data-em-breve]')) elemento.hidden = true;
   for (const elemento of document.querySelectorAll('[data-publicado]')) elemento.hidden = false;
-  document.querySelector('[data-link="apk"]').href = apk;
-  document.querySelector('[data-link="web"]').href = web;
+  for (const link of document.querySelectorAll('[data-link="apk"]')) link.href = apk;
+  for (const link of document.querySelectorAll('[data-link="web"]')) link.href = web;
 }
 
 const publicacao = await lerPublicacao();
