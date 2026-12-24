@@ -13,6 +13,7 @@
   --texto: var(--carvao);
   --texto-2: var(--aco);
   --cartao: #ffffff;
+  --rotulo: var(--hinomaru);
   --raio: 12px;
   --largura: 1120px;
   --titulo: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
@@ -26,11 +27,13 @@
     --texto-2: var(--texto-claro-2);
     --cartao: var(--carvao-2);
     --borda-clara: #2f2f2f;
+    --rotulo: var(--dourado);
   }
 }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body { margin: 0; background: var(--fundo); color: var(--texto); font-family: var(--corpo); font-size: 17px; line-height: 1.6; }
 img, svg { max-width: 100%; }
 a { color: inherit; }
@@ -47,8 +50,8 @@ section[id] { scroll-margin-top: 64px; }
 .secao-escura { background: var(--carvao); color: var(--kimono); }
 .secao-escura .subtitulo, .secao-escura .texto-2 { color: var(--texto-claro-2); }
 .subtitulo { color: var(--texto-2); font-size: 19px; max-width: 680px; }
-.rotulo { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--hinomaru); margin-bottom: 8px; }
-.secao-escura .rotulo { color: var(--dourado); }
+.rotulo { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--rotulo); margin-bottom: 8px; }
+.secao-escura .rotulo, .heroi .rotulo { color: var(--dourado); }
 
 .pular { position: absolute; left: -9999px; }
 .pular:focus { left: 16px; top: 16px; background: var(--kimono); color: var(--carvao); padding: 8px 12px; z-index: 10; }
@@ -85,7 +88,9 @@ a:focus-visible, .botao:focus-visible, summary:focus-visible { outline: 3px soli
 
 .heroi { background: var(--carvao); color: var(--kimono); padding: 72px 0 96px; overflow: hidden; }
 .heroi .conteiner { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; }
-.heroi h1 span { color: var(--hinomaru); }
+.heroi h1 { font-size: clamp(42px, 6.4vw, 72px); }
+.heroi h1 span { color: #e8354f; }
+.situacao { border-left: 4px solid var(--dourado); padding-left: 14px; margin: 18px 0 0; max-width: 620px; }
 .heroi .subtitulo { color: var(--texto-claro-2); }
 .acoes { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
 
@@ -128,6 +133,8 @@ a:focus-visible, .botao:focus-visible, summary:focus-visible { outline: 3px soli
 .plano.destaque { border: 2px solid var(--hinomaru); }
 .plano .faixa { font-family: var(--titulo); font-size: 40px; line-height: 1; }
 .plano .texto-2 { color: var(--texto-2); font-size: 15px; }
+.planos-resumo { max-width: 720px; font-size: 20px; margin-top: 24px; }
+.planos-detalhe .planos { margin-top: 20px; }
 .nota { color: var(--texto-2); font-size: 15px; margin-top: 20px; }
 
 .perguntas { max-width: 780px; margin-top: 32px; }
@@ -144,7 +151,7 @@ details p { color: var(--texto-2); margin-top: 10px; }
 
 .rodape { background: var(--carvao); color: var(--texto-claro-2); padding: 32px 0; font-size: 15px; }
 .rodape .conteiner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center; }
-.rodape nav { display: flex; gap: 20px; }
+.rodape nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 
 .documento { max-width: 780px; padding: 56px 16px 80px; margin: 0 auto; }
 .documento h1 { font-size: clamp(40px, 7vw, 64px); }
@@ -175,8 +182,10 @@ details p { color: var(--texto-2); margin-top: 10px; }
 
 @media (max-width: 560px) {
   .secao { padding: 56px 0; }
-  .celulares { flex-direction: column; align-items: center; }
-  .celular.claro { transform: none; }
+  .heroi { padding: 40px 0 56px; }
+  .celulares { gap: 10px; }
+  .celular { width: 50%; padding: 12px 8px; border-width: 4px; }
+  .celular .aula { padding: 7px 6px; }
   .planos { grid-template-columns: 1fr; }
   .escolha { grid-template-columns: 1fr; }
   .topo__acoes .botao { display: none; }

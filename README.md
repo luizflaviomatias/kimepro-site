@@ -24,13 +24,13 @@ kimepro-app. O `logo.svg` sai de `apps/mobile/assets/marca/logo.svg` do app.
 | `logo.svg` | Marca e favicon |
 | `tutoriais/` | Vídeo tutorial (MP4, WebM, poster, legendas e capítulos), o estilo e o script da seção; `gravacao/` regrava o vídeo |
 | `versao.json` | Versão publicada do app: liga os botões de `instalar.html` e avisa o app Android de versão nova |
-| `publicacao.js` | Lê o `versao.json` e libera os botões de instalação |
+| `publicacao.js` | Lê o `versao.json` e, com o app publicado, troca o convite para testar pelos botões de instalação (`index.html` e `instalar.html`) |
 | `app/` | App web do iPhone, publicado pelo workflow *Publicar app web* do kimepro-app |
 
 ## Antes do lançamento
 
 - [ ] Revisar a política de privacidade e os termos com um advogado e incluir a empresa responsável, o CNPJ e o canal do encarregado de dados.
-- [ ] Publicar os preços dos planos.
+- [ ] Publicar os preços dos planos: pôr o preço em cada cartão, tirar os cartões do `<details>` e apagar o `inicio.planos.resumo`.
 - [ ] Publicar a primeira versão: anexar `kimepro.apk` a uma Release do kimepro-site e trocar `"publicado"` para `true` no `versao.json`.
 - [ ] Trocar as telas desenhadas em CSS por capturas reais do app.
 - [ ] Apontar o domínio próprio, quando registrado.
